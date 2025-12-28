@@ -55,9 +55,11 @@ The autonomous driving system follows a **sensor-fusion-based reactive navigatio
 
 ### High-Level Control Loop
 
+```text
 Camera Image ──▶ Lane Detection ──▶ Steering Command  
 │  
 └────▶ LiDAR Scan ──▶ Obstacle Avoidance ──▶ Velocity Adjustment  
+```
 
 ---
 
